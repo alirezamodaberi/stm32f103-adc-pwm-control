@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"adc-pwm\startup_stm32f103xb.o"
+"adc-pwm\main.o"
+"adc-pwm\stm32f1xx_it.o"
+"adc-pwm\stm32f1xx_hal_msp.o"
+"adc-pwm\stm32f1xx_hal_gpio_ex.o"
+"adc-pwm\stm32f1xx_hal_adc.o"
+"adc-pwm\stm32f1xx_hal_adc_ex.o"
+"adc-pwm\stm32f1xx_hal.o"
+"adc-pwm\stm32f1xx_hal_rcc.o"
+"adc-pwm\stm32f1xx_hal_rcc_ex.o"
+"adc-pwm\stm32f1xx_hal_gpio.o"
+"adc-pwm\stm32f1xx_hal_dma.o"
+"adc-pwm\stm32f1xx_hal_cortex.o"
+"adc-pwm\stm32f1xx_hal_pwr.o"
+"adc-pwm\stm32f1xx_hal_flash.o"
+"adc-pwm\stm32f1xx_hal_flash_ex.o"
+"adc-pwm\stm32f1xx_hal_exti.o"
+"adc-pwm\stm32f1xx_hal_tim.o"
+"adc-pwm\stm32f1xx_hal_tim_ex.o"
+"adc-pwm\system_stm32f1xx.o"
+--strict --scatter "adc-pwm\adc-pwm.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "adc-pwm.map" -o adc-pwm\adc-pwm.axf
