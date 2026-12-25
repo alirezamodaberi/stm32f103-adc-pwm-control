@@ -30,3 +30,33 @@ PWM output is **disabled (0%)** unless the enable pin (PB7) is HIGH.
 | PB7  | GPIO Input            | Enable pin (active HIGH, pull-down)  |
 
 ## Behavior / Logic
+if (PB7 == HIGH):
+adc_value = ADC_Read(PA0) // 0 .. 4095
+duty = (1 - adc_value / 4095) * MAX_DUTY
+PWM_SetDuty(PA8, duty)
+else:
+PWM_SetDuty(PA8, 0) // output forced to 0
+
+- Input voltage UP   -> PWM duty DOWN
+- Input voltage DOWN -> PWM duty UP
+- PB7 LOW            -> PWM output = 0
+
+## Build & Flash
+
+1. Open the project in **STM32CubeIDE** (or your preferred toolchain).
+2. Build the project (`Project > Build All`).
+3. Connect your STM32 board via ST-Link.
+4. Flash the firmware (`Run > Debug` or `Run`).
+
+## Project Structure
+Core/ Application source code (main.c, etc.)
+Drivers/ STM32 HAL / CMSIS drivers
+docs/ Schematic and wiring images
+
+## License
+
+This project is licensed under the MIT License - see [LICENSE](LICENSE).
+
+## Author
+
+- Your Name - [GitHub Profile](https://github.com/alirezamodaberi)
