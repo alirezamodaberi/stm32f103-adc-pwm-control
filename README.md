@@ -4,7 +4,7 @@ An STM32 project that reads a potentiometer via ADC and generates a PWM signal
 whose duty cycle is **inversely proportional** to the input voltage.
 PWM output is **disabled (0%)** unless the enable pin (PB7) is HIGH.
 
-![Circuit Schematic](schematic.png)
+![Circuit Schematic](schematic.PNG)
 *Figure 1: Circuit schematic and wiring diagram*
 
 ## Features
